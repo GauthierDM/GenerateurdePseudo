@@ -1,0 +1,13 @@
+{
+  "name": "pseudo-generator",
+  "version": "1.0.0",
+  "description": "Générateur de pseudos de joueurs e-sport (3 à 10 caractères), sans dépendance.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": "./src/index.js",
+  "scripts": {
+    "test": "node test/testPseudoGenerator.js",
+    "demo": "node demo.js"
+  },
+  "private": true
+}
